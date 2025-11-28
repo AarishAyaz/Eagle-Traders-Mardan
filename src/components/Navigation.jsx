@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ChevronRight, Mail, Phone, MapPin, Award, Users, Target, Lightbulb, Heart, TrendingUp, CheckCircle, Building2, Package, Wrench, Shield, Clock, DollarSign, Briefcase, MapPinned } from 'lucide-react';
+import Eagle from '../assets/Eagle.png'
 
 // Navigation Component
 const Navigation = () => {
@@ -26,8 +27,8 @@ const Navigation = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-20">
           <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-gradient-to-br from-blue-500 to-blue-700 rounded-lg flex items-center justify-center">
-              <span className="text-white font-bold text-xl">ET</span>
+            <div className="w-40 h-30 flex items-center justify-center mt-5">
+              <img src={Eagle} alt='Eagle Traders'></img>
             </div>
             <div>
               <h1 className="text-white font-bold text-xl">Eagle Traders</h1>

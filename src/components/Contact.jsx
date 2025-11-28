@@ -3,7 +3,7 @@ import { Menu, X, ChevronRight, Mail, Phone, MapPin, Award, Users, Target, Light
 
 const Contact = () => {
   return (
-    <section id="contact" className="py-20 bg-gray-900">
+    <section id="contact" className="py-20 bg-gradient-to-br from-gray-900 via-gray-700 to-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold text-white mb-4">Contact Us</h2>
@@ -39,7 +39,7 @@ const Contact = () => {
                 <div className="bg-blue-600 rounded-lg p-3 mr-4">
                   <Mail className="text-white" size={24} />
                 </div>
-                <div>
+                <div >
                   <h4 className="text-white font-semibold mb-1">Email</h4>
                   <p className="text-gray-400">eagletraders1991@gmail.com</p>
                 </div>

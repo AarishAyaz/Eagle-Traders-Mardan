@@ -1,6 +1,6 @@
 const DirectorMessage = () => {
   return (
-    <section className="py-20 bg-gray-800">
+    <section className="py-20 bg-gradient-to-br from-gray-900 via-gray-700 to-gray-900">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="bg-gradient-to-br from-gray-900 to-gray-800 rounded-2xl p-8 md:p-12 border border-gray-700 shadow-2xl">
           <div className="text-center mb-8">
